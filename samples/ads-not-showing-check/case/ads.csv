@@ -1,7 +1,0 @@
-Ad ID,Campaign,Ad group,Ad state,Status,Policy details,Status since,Final URL
-9001,Storage Leeds,Self storage,Enabled,Disapproved,Destination not working,2026-12-10,https://cobaltstorage.example/leeds-new
-9002,Storage Leeds,Self storage,Paused,Paused,,2026-06-01,https://cobaltstorage.example/leeds
-9003,Storage Leeds,Business storage,Enabled,Not eligible: campaign ended,,2026-12-09,https://cobaltstorage.example/business
-9004,Storage Bradford,Self storage Bradford,Enabled,Not eligible: campaign paused,,2026-12-01,https://cobaltstorage.example/bradford
-9005,Storage York,Self storage York,Enabled,Eligible,,2026-05-11,https://cobaltstorage.example/york
-9006,Van hire,Van hire Leeds,Enabled,Under review,,2026-12-14,https://cobaltstorage.example/van-hire

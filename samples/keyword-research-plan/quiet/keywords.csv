@@ -1,8 +1,0 @@
-Search keyword report
-"1 January 2026 - 29 December 2026"
-Keyword status,Keyword,Match type,Campaign,Ad group,Currency code,Clicks,Cost,Conversions
-Enabled,[piano tuner york],Exact match,"Search, tuning",Tuning,GBP,214,391.60,47.00
-Enabled,[piano tuner near me],Exact match,"Search, tuning",Tuning,GBP,96,181.40,19.00
-Enabled,"""piano tuner""",Phrase match,"Search, tuning",Tuning,GBP,71,139.90,11.00
-Enabled,"""piano tuning""",Phrase match,"Search, tuning",Tuning,GBP,133,252.70,22.00
-Enabled,"""piano tuning cost""",Phrase match,"Search, tuning",Tuning,GBP,18,30.60,3.00

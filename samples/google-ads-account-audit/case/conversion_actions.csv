@@ -1,8 +1,0 @@
-Conversion action,Status,Primary or secondary,Category,Source,Count,Value,Conversions (30 days),Last conversion
-Enquiry form sent,Enabled,Primary,Submit lead form,Website tag,One,none,92,2026-12-12
-generate_lead (Analytics),Enabled,Primary,Submit lead form,Google Analytics,Every,none,87,2026-12-12
-Brochure page opened,Enabled,Primary,Page view,Website tag,Every,none,184,2026-12-12
-Call over 60 seconds,Enabled,Primary,Phone call lead,Calls from ads,One,none,23,2026-12-11
-Sample pack ordered,Enabled,Primary,Other,Website tag,Every,none,16,2026-12-11
-Showroom visit booked,Enabled,Primary,Book appointment,Website tag,One,none,0,2026-09-14
-Newsletter,Enabled,Secondary,Sign-up,Website tag,One,none,0,2026-12-10

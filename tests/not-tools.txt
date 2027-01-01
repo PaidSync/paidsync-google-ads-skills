@@ -1,9 +1,0 @@
-account_id
-date_range
-next_offset
-next_page_token
-campaign_id
-mcc_id
-location_ids
-language_id
-sort_by

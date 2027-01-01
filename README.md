@@ -2,7 +2,7 @@
 
 Twelve skills for Google Ads. Start with one question, have the whole account checked, see where money goes without a result, get negative keywords that block no buyer, or plan a first Search campaign. The others answer one thing each: why an ad does not show, what to change in a refused ad, which keywords come next, whether Performance Max finds new customers, what bid target a campaign can carry, why clicks are so dear, and which of Google's recommendations to take. Each skill does one job, shows the numbers behind its answer, and says when they are too thin.
 
-They work in claude.ai, Claude Code, Codex, Cursor and any agent that reads `SKILL.md` files. Made-up sample files are in `samples/`.
+They work in claude.ai, Claude Code, Codex, Cursor and any agent that reads `SKILL.md` files.
 
 PaidSync.ai is independent and is not made, sponsored or endorsed by Google. Google Ads, Performance Max and Keyword Planner are products of Google LLC, and Google is its trademark.
 
@@ -33,7 +33,7 @@ With the skills CLI, from the folder you work in:
 npx skills add PaidSync/paidsync-google-ads-skills
 ```
 
-- **claude.ai**: install the plugin from the directory, or run `scripts/package-claude-zips.sh` to make one zip per skill and upload it in Customize > Skills. Code execution must be on in Settings > Capabilities.
+- **claude.ai**: install the plugin from the directory, or zip one folder from `skills/` and upload it in Customize > Skills. Code execution must be on in Settings > Capabilities.
 - **By hand**: copy a folder from `skills/` into `.claude/skills/` (Claude Code) or `.agents/skills/` (Codex, Cursor).
 
 Then ask in plain words, for example "Where am I wasting money in Google Ads?", "Build a Google Search campaign for my business" or "Should I apply Google's recommendations?".
@@ -130,7 +130,7 @@ Claude is instructed to make a change only when you ask for it. Many change tool
 
 ## Contributing
 
-Issues and pull requests are welcome. Keep each skill to one job, try it on the sample files against `tests/expected-answers.md`, add a test prompt to `tests/trigger-prompts.md` for any new behaviour, and run `python3 scripts/check-skills.py` before opening a pull request. A PaidSync tool named in a skill must be listed in `tests/connector-tools.txt`.
+Issues and pull requests are welcome. Keep each skill to one job, and try it on made-up numbers before you open a pull request.
 
 ## Licence
 

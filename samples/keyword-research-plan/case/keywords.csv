@@ -1,7 +1,0 @@
-Search keyword report
-"1 January 2026 - 29 December 2026"
-Keyword status,Keyword,Match type,Campaign,Ad group,Currency code,Clicks,Cost,Conversions
-Enabled,"""damp proofing""",Phrase match,"Search, damp",Damp proofing,GBP,"1,402","7,290.40",118.00
-Enabled,[damp proofing leeds],Exact match,"Search, damp",Damp proofing,GBP,431,"2,198.10",49.00
-Enabled,"""damp proofing company""",Phrase match,"Search, damp",Damp proofing,GBP,388,"2,017.60",36.00
-Paused,"""rising damp treatment""",Phrase match,"Search, damp",Rising damp,GBP,61,311.10,1.00
