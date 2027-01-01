@@ -10,7 +10,7 @@
     {
       "name": "paidsync-google-ads-skills",
       "source": "./",
-      "description": "Audit an account, find wasted spend, pick negative keywords, build a Search campaign, find out why ads do not show, and check Performance Max, bid targets and Quality Score.",
+      "description": "Audit an account, find wasted spend, pick negative keywords, build a Search campaign, find out why ads do not show, and check Performance Max, bid targets and Quality Score. Its PaidSync connector also has tools that publish, delete, send, change what you spend and change access in the accounts you connect; README.md lists them.",
       "category": "marketing"
     }
   ]
