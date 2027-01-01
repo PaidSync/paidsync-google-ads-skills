@@ -1,0 +1,24 @@
+Campaign,Conversion action,Conversions
+"Search, kitchens",Enquiry form sent,30
+"Search, kitchens",generate_lead (Analytics),28
+"Search, kitchens",Brochure page opened,60
+"Search, kitchens",Call over 60 seconds,9
+"Search, fitted wardrobes",Enquiry form sent,4
+"Search, fitted wardrobes",generate_lead (Analytics),4
+"Search, fitted wardrobes",Brochure page opened,30
+"Search, fitted wardrobes",Call over 60 seconds,1
+"Performance Max, all",Enquiry form sent,8
+"Performance Max, all",generate_lead (Analytics),7
+"Performance Max, all",Brochure page opened,32
+"Performance Max, all",Call over 60 seconds,2
+"Performance Max, showroom",Enquiry form sent,29
+"Performance Max, showroom",generate_lead (Analytics),28
+"Performance Max, showroom",Brochure page opened,44
+"Performance Max, showroom",Call over 60 seconds,5
+"Search, sample packs",Sample pack ordered,16
+"Search, sample packs",Enquiry form sent,1
+"Search, sample packs",generate_lead (Analytics),1
+Brackwell name,Enquiry form sent,20
+Brackwell name,generate_lead (Analytics),19
+Brackwell name,Brochure page opened,18
+Brackwell name,Call over 60 seconds,6

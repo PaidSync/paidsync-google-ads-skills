@@ -1,0 +1,9 @@
+Search keyword report
+"2 November 2026 - 29 November 2026"
+Keyword status,Keyword,Match type,Campaign,Ad group,Final URL,Currency code,Clicks,Cost,Conversions,Quality Score,Exp. CTR,Ad relevance,Landing page exp.
+Enabled,hexley violins,Phrase match,Brand,Brand,https://hexley-violins.example/,GBP,74,25.90,15.00,10,Above average,Above average,Above average
+Enabled,violin repair,Phrase match,Violin repair,Repair,https://hexley-violins.example/repair,GBP,161,291.30,20.00,8,Above average,Average,Above average
+Enabled,violin repair shop,Phrase match,Violin repair,Repair,https://hexley-violins.example/repair,GBP,72,129.60,9.00,7,Average,Above average,Average
+Enabled,bow rehair,Phrase match,Violin repair,Repair,https://hexley-violins.example/repair,GBP,32,54.80,4.00,6,Average,Average,Average
+Enabled,cello repair,Phrase match,Violin repair,Repair,https://hexley-violins.example/repair,GBP,3,6.70,0.00,4,Average,Below average,Average
+Enabled,viola setup,Phrase match,Violin repair,Repair,https://hexley-violins.example/repair,GBP,0,0.00,0.00, --, --, --, --

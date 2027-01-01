@@ -1,0 +1,7 @@
+Checked on,Address,Device,Result,Ends at,What the page says
+2026-12-14,https://haldenbikes.example/city,desktop,200,same,15% off city and folding e-bikes until 31 January 2027. First service free with every bike.
+2026-12-14,https://haldenbikes.example/folding,phone,200,same,15% off city and folding e-bikes until 31 January 2027. First service free with every bike.
+2026-12-14,https://haldenbikes.example/cargo,desktop,200,same,"Cargo e-bikes from 3,900."
+2026-12-14,https://haldenbikes.example/cargo,phone,404,same,Page not found
+2026-12-14,https://haldenbikes.example/parts/voltra,desktop,200,same,"Voltra motor parts with prices and a basket. ""Halden Bikes is an independent reseller, not part of Voltra."""
+2026-12-14,https://haldenbikes.example/parts/voltra,phone,200,same,The same as on desktop

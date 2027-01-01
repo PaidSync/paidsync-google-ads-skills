@@ -1,0 +1,17 @@
+{
+  "name": "paidsync-google-ads-skills",
+  "owner": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "description": "Google Ads and PPC Audit Skills by PaidSync.ai: a PPC audit, wasted spend, negative keywords and campaign setup for Claude Code and Codex.",
+  "plugins": [
+    {
+      "name": "paidsync-google-ads-skills",
+      "source": "./",
+      "description": "Audit an account, find wasted spend, pick negative keywords, build a Search campaign, find out why ads do not show, and check Performance Max, bid targets and Quality Score.",
+      "category": "marketing"
+    }
+  ]
+}

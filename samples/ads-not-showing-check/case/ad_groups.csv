@@ -1,0 +1,7 @@
+Campaign,Ad group,Ad group state,Status
+Storage Leeds,Self storage,Enabled,Not eligible
+Storage Leeds,Business storage,Enabled,Not eligible
+Storage Leeds,Student storage,Paused,Paused
+Storage Bradford,Self storage Bradford,Enabled,Not eligible
+Storage York,Self storage York,Enabled,Eligible
+Van hire,Van hire Leeds,Enabled,Pending

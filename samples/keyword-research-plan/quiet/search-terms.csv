@@ -1,0 +1,9 @@
+Search terms report
+"1 October 2026 - 29 December 2026"
+Search term,Match type,Added/Excluded,Campaign,Ad group,Currency code,Clicks,Impr.,CTR,Avg. CPC,Cost,Conversions,Cost / conv.
+piano tuner york,Exact match,Added,"Search, tuning",Tuning,GBP,58,402,14.43%,1.80,104.40,13.00,8.03
+piano tuning,Exact match,Added,"Search, tuning",Tuning,GBP,31,366,8.47%,1.90,58.90,5.00,11.78
+piano tuner near me,Exact match,Added,"Search, tuning",Tuning,GBP,27,211,12.80%,1.90,51.30,6.00,8.55
+piano tuners york,Phrase match (close variant),None,"Search, tuning",Tuning,GBP,12,96,12.50%,1.90,22.80,2.00,11.40
+how to tune a piano,Phrase match,None,"Search, tuning",Tuning,GBP,5,74,6.76%,1.70,8.50,0.00,0.00
+Total: Search terms, --, --, --, --,GBP,133,"1,149",11.58%,1.85,245.90,26.00,9.46

@@ -1,0 +1,6 @@
+Date & time,User,Campaign,Change
+2026-12-14 09:12,dana@cobaltstorage.example,Van hire,Campaign created
+2026-12-10 11:40,dana@cobaltstorage.example,Storage Leeds,Ad 9001: final URL changed from https://cobaltstorage.example/leeds to https://cobaltstorage.example/leeds-new
+2026-12-07 16:05,dana@cobaltstorage.example,Storage Leeds,Budget changed from 60.00 to 40.00
+2026-12-01 08:30,owner@cobaltstorage.example,Storage Bradford,Campaign paused
+2026-11-20 10:22,dana@cobaltstorage.example,Storage Leeds,End date changed from none to 2026-12-08

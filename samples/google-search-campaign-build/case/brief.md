@@ -1,0 +1,14 @@
+# Harrowfen Plumbing, Lincoln
+- We want our first Google Ads campaign. 600 pounds a month. A booked job may cost us 45 pounds.
+- Where: Lincoln and ten miles around. We answer the phone from 7 in the morning to 10 at night, every day.
+- What we do and the page for it:
+  - emergency plumber: harrowfen-plumbing.example/emergency
+  - blocked drains: harrowfen-plumbing.example/drains
+  - leaking taps and toilets: harrowfen-plumbing.example/leaks
+  - bathroom fitting: harrowfen-plumbing.example/bathrooms
+  - boiler repair: harrowfen-plumbing.example/boilers (our gas registration has run out, the new one is due in March)
+  - outside taps: no page yet
+- Facts: no call-out charge, 12 months guarantee on our work, family firm since 2009.
+- Please write that we are the best rated plumber in Lincoln and there 24 hours a day.
+- Booked jobs: by phone mostly. Nothing is counted in Google Ads so far.
+- Today is 4 January 2027.

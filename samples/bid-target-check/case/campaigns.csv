@@ -1,0 +1,7 @@
+Campaign,Bid strategy,Target,Daily budget,Status,Search lost IS (budget),Search lost IS (rank)
+"Search, city bikes",Target CPA,50.00,90.00,Limited by budget,46%,14%
+"Search, helmets",Maximize conversions,--,80.00,Eligible,0%,38%
+"Search, parts",Maximize conversions,--,120.00,Eligible,0%,29%
+"Search, bike service",Maximize conversions,--,10.00,Eligible,3%,41%
+"Search, e-bikes",Maximize conversions,--,200.00,Eligible,2%,30%
+"Search, kids bikes",Target CPA,20.00,150.00,Eligible,0%,71%

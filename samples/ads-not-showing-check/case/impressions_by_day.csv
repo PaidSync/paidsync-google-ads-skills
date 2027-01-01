@@ -1,0 +1,62 @@
+Day,Campaign,Ad group,Impressions,Clicks,Cost
+2026-11-23,Storage Leeds,Self storage,298,21,33.60
+2026-11-23,Storage Leeds,Business storage,112,8,12.80
+2026-11-23,Storage Bradford,Self storage Bradford,150,11,17.60
+2026-11-23,Storage York,Self storage York,218,15,24.00
+2026-11-24,Storage Leeds,Self storage,289,20,32.00
+2026-11-24,Storage Leeds,Business storage,110,8,12.80
+2026-11-24,Storage Bradford,Self storage Bradford,155,11,17.60
+2026-11-24,Storage York,Self storage York,201,14,22.40
+2026-11-25,Storage Leeds,Self storage,299,21,33.60
+2026-11-25,Storage Leeds,Business storage,126,9,14.40
+2026-11-25,Storage Bradford,Self storage Bradford,139,10,16.00
+2026-11-25,Storage York,Self storage York,214,15,24.00
+2026-11-26,Storage Leeds,Self storage,294,21,33.60
+2026-11-26,Storage Leeds,Business storage,109,8,12.80
+2026-11-26,Storage Bradford,Self storage Bradford,140,10,16.00
+2026-11-26,Storage York,Self storage York,211,15,24.00
+2026-11-27,Storage Leeds,Self storage,301,21,33.60
+2026-11-27,Storage Leeds,Business storage,110,8,12.80
+2026-11-27,Storage Bradford,Self storage Bradford,145,10,16.00
+2026-11-27,Storage York,Self storage York,200,14,22.40
+2026-11-28,Storage Leeds,Self storage,305,21,33.60
+2026-11-28,Storage Leeds,Business storage,121,8,12.80
+2026-11-28,Storage Bradford,Self storage Bradford,139,10,16.00
+2026-11-28,Storage York,Self storage York,216,15,24.00
+2026-11-29,Storage Leeds,Self storage,291,20,32.00
+2026-11-29,Storage Leeds,Business storage,115,8,12.80
+2026-11-29,Storage Bradford,Self storage Bradford,158,11,17.60
+2026-11-29,Storage York,Self storage York,218,15,24.00
+2026-11-30,Storage Leeds,Self storage,306,21,33.60
+2026-11-30,Storage Leeds,Business storage,109,8,12.80
+2026-11-30,Storage Bradford,Self storage Bradford,156,11,17.60
+2026-11-30,Storage York,Self storage York,216,15,24.00
+2026-12-01,Storage Leeds,Self storage,300,21,33.60
+2026-12-01,Storage Leeds,Business storage,109,8,12.80
+2026-12-01,Storage York,Self storage York,205,14,22.40
+2026-12-02,Storage Leeds,Self storage,289,20,32.00
+2026-12-02,Storage Leeds,Business storage,125,9,14.40
+2026-12-02,Storage York,Self storage York,202,14,22.40
+2026-12-03,Storage Leeds,Self storage,297,21,33.60
+2026-12-03,Storage Leeds,Business storage,121,8,12.80
+2026-12-03,Storage York,Self storage York,202,14,22.40
+2026-12-04,Storage Leeds,Self storage,305,21,33.60
+2026-12-04,Storage Leeds,Business storage,111,8,12.80
+2026-12-04,Storage York,Self storage York,216,15,24.00
+2026-12-05,Storage Leeds,Self storage,297,21,33.60
+2026-12-05,Storage Leeds,Business storage,125,9,14.40
+2026-12-05,Storage York,Self storage York,219,15,24.00
+2026-12-06,Storage Leeds,Self storage,293,21,33.60
+2026-12-06,Storage Leeds,Business storage,111,8,12.80
+2026-12-06,Storage York,Self storage York,216,15,24.00
+2026-12-07,Storage Leeds,Self storage,306,21,33.60
+2026-12-07,Storage Leeds,Business storage,128,9,14.40
+2026-12-07,Storage York,Self storage York,204,14,22.40
+2026-12-08,Storage Leeds,Self storage,299,21,33.60
+2026-12-08,Storage Leeds,Business storage,111,8,12.80
+2026-12-08,Storage York,Self storage York,215,15,24.00
+2026-12-09,Storage York,Self storage York,220,15,24.00
+2026-12-10,Storage York,Self storage York,200,14,22.40
+2026-12-11,Storage York,Self storage York,216,15,24.00
+2026-12-12,Storage York,Self storage York,199,14,22.40
+2026-12-13,Storage York,Self storage York,217,15,24.00

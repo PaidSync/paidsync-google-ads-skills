@@ -1,0 +1,41 @@
+{
+  "name": "paidsync-google-ads-skills",
+  "displayName": "Google Ads and PPC Audit Skills by PaidSync.ai",
+  "version": "1.0.0",
+  "description": "PPC audit and campaign setup for Google Ads in Claude: find wasted ad spend, turn search terms into negative keywords, do keyword research, build a search campaign, and look into ads not showing. Also disapproved ads, target CPA, Quality Score and Performance Max. PaidSync.ai's Google Ads connector (MCP) reads your paid search reports live, or paste an export. It can create campaigns and change budgets, bids, keywords and negatives. The skills show each change first and wait for your approval.",
+  "author": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "homepage": "https://paidsync.ai/connect?utm_source=claude_directory&utm_medium=plugin&utm_campaign=paidsync-google-ads-skills",
+  "repository": "https://github.com/PaidSync/paidsync-google-ads-skills",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "ppc-audit",
+    "wasted-spend",
+    "negative-keywords",
+    "search-campaign",
+    "performance-max",
+    "keyword-research",
+    "quality-score",
+    "google-ads-mcp",
+    "ppc",
+    "agent-skills"
+  ],
+  "privacyPolicyUrl": "https://paidsync.ai/privacy",
+  "termsOfServiceUrl": "https://paidsync.ai/terms",
+  "skills": "./skills",
+  "mcpServers": {
+    "paidsync": {
+      "type": "http",
+      "url": "https://mcp.paidsync.ai/mcp",
+      "headers": {
+        "X-PaidSync-Plugin": "google-ads-skills"
+      }
+    }
+  },
+  "supportUrl": "https://github.com/PaidSync/paidsync-google-ads-skills/issues",
+  "documentationUrl": "https://github.com/PaidSync/paidsync-google-ads-skills#readme"
+}

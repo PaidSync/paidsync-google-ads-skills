@@ -1,0 +1,10 @@
+Campaign,Ad group,Keyword,Match type,Keyword state,Status,Status reasons,Max. CPC,Est. first page bid,Quality Score
+Storage Leeds,Self storage,self storage leeds,Phrase,Enabled,Not eligible,Campaign ended,--,2.10,7
+Storage Leeds,Self storage,storage units leeds,Exact,Enabled,Not eligible,Campaign ended,--,2.40,6
+Storage Leeds,Self storage,free storage quote leeds,Phrase,Enabled,Not eligible,Campaign ended,--,--,--
+Storage Leeds,Business storage,business storage leeds,Phrase,Enabled,Not eligible,Campaign ended,--,1.90,6
+Storage Leeds,Business storage,archive box storage leeds,Exact,Enabled,Not eligible,Campaign ended; low search volume,--,--,--
+Storage Leeds,Student storage,student storage leeds,Phrase,Enabled,Not eligible,Campaign ended; ad group paused,--,1.20,8
+Storage Bradford,Self storage Bradford,self storage bradford,Phrase,Enabled,Not eligible,Campaign paused,--,1.80,6
+Storage York,Self storage York,self storage york,Phrase,Enabled,Eligible,,--,1.70,7
+Van hire,Van hire Leeds,van hire leeds,Phrase,Enabled,Under review,,--,--,--

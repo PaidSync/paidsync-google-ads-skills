@@ -1,0 +1,7 @@
+Campaign,Ad group,Ad,Status,Policy
+"Search, kitchens",Kitchens,Ad 1,Eligible,
+"Search, kitchens",Kitchens,Ad 2,Eligible,
+"Search, kitchens",Handleless kitchens,Ad 1,Disapproved,Destination not working
+"Search, fitted wardrobes",Wardrobes,Ad 1,Eligible,
+"Search, worktops",Worktops,Ad 1,Eligible,
+Brackwell name,Name,Ad 1,Eligible,

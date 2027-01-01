@@ -1,0 +1,5 @@
+Campaign,Campaign state,Status,Status reasons,Campaign type,Budget,Bid strategy,Start date,End date,Locations
+Storage Leeds,Enabled,Ended,Campaign ended,Search,40.00,Maximize conversions,2026-03-02,2026-12-08,Leeds + 15 mi
+Storage Bradford,Paused,Paused,Campaign paused,Search,25.00,Maximize conversions,2026-03-02,--,Bradford
+Storage York,Enabled,Eligible (limited),Limited by budget,Search,30.00,Maximize conversions,2026-05-11,--,York + 10 mi
+Van hire,Enabled,Pending,Most ads under review,Search,20.00,Maximize clicks,2026-12-14,--,Leeds + 15 mi

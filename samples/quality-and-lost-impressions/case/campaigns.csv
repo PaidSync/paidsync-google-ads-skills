@@ -1,0 +1,10 @@
+Campaign report
+"2 November 2026 - 29 November 2026"
+Campaign,Campaign status,Campaign type,Currency code,Budget,Clicks,Impr.,Avg. CPC,Cost,Conversions,Cost / conv.,Search impr. share,Search lost IS (budget),Search lost IS (rank),Search top IS,Search lost top IS (budget),Search lost top IS (rank)
+Brand,Enabled,Search,EUR,15.00,310,"1,240",0.44,136.40,62.00,2.20,94.10%,0.00%,5.90%,91.80%,0.00%,8.20%
+Window blinds,Enabled,Search,EUR,90.00,840,"15,200",2.35,"1,974.00",42.00,47.00,46.20%,2.10%,51.70%,28.40%,1.90%,69.70%
+Shutters,Enabled,Search,EUR,45.00,426,"5,120",2.91,"1,241.10",36.00,34.47,44.00%,42.50%,13.50%,35.10%,44.20%,20.70%
+Conservatory,Enabled,Search,EUR,30.00,262,"4,710",3.20,838.20,7.00,119.74,< 10%,55.00%,37.80%,< 10%,52.60%,41.90%
+Electric blinds,Enabled,Search,EUR,60.00,495,"6,930",2.80,"1,386.00",55.00,25.20,41.00%,3.00%,56.00%,22.60%,2.70%,74.70%
+Office,Enabled,Search,EUR,20.00,174,"2,480",3.00,522.00,9.00,58.00,38.50%,4.50%,57.00%,24.00%,4.10%,71.90%
+Total: Campaigns, --, --,EUR, --,"2,507","35,680",2.43,"6,097.70",211.00,28.90, --, --, --, --, --, --
